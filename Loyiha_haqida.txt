@@ -1,0 +1,16 @@
+TECHSTORE — E03 LOYIHA
+
+Loyiha nomi: Lenovo IdeaPad 5 mahsulot sahifasi
+Loyiha turi: Internet-do‘kon sahifasi
+
+Fayllar:
+- index.html — sahifaning HTML tuzilishi
+- style.css — sahifaning dizayni va moslashuvchan ko‘rinishi
+- script.js — savatga va sevimlilarga qo‘shish tugmalari
+- README.md — loyiha haqida qisqacha ma’lumot
+
+Ishga tushirish:
+1. Barcha fayllarni bitta papkaga joylang.
+2. index.html faylini brauzerda oching.
+
+Eslatma: Mahsulot nomi, narxi va texnik xususiyatlari namuna sifatida berilgan.
